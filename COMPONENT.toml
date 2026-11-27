@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-craft-print"
+version = "0.1.0"
+category = "craft"
+description = "Craft print prepress and color separation studio for SigmaOS"
