@@ -10,7 +10,7 @@ use std::env;
 use std::path::PathBuf;
 use std::process::{exit, Command};
 
-const CANDIDATES: &[&str] = &["scribus","system-config-printer"];
+const CANDIDATES: &[&str] = &["scribus", "system-config-printer"];
 
 #[derive(Parser)]
 #[command(name = "sigmaos-craft-print", about = "Craft print layout for SigmaOS")]
@@ -60,7 +60,10 @@ fn main() {
         Commands::Status => match pick(None) {
             Some(p) => println!("sigmaos-craft-print: ready — using {}", p.display()),
             None => {
-                eprintln!("sigmaos-craft-print: no backing application found; install one of: {}", CANDIDATES.join(", "));
+                eprintln!(
+                    "sigmaos-craft-print: no backing application found; install one of: {}",
+                    CANDIDATES.join(", ")
+                );
                 exit(1);
             }
         },
