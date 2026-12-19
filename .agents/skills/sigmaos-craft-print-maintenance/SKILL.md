@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-print-maintenance
-description: Maintain SigmaOS-craft-print (system): Craft print prepress and color separation studio for SigmaOS
+description: "Maintain SigmaOS-craft-print (system): Craft print prepress and color separation studio for SigmaOS"
 ---
 
 # SigmaOS-craft-print Maintenance & Parity Skill
