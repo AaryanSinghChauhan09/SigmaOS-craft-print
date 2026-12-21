@@ -4,7 +4,7 @@ Craft print prepress and color separation studio for SigmaOS
 
 ## Overview
 
-`SigmaOS-craft-print` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-craft-print` — Craft print prepress and color separation studio for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
