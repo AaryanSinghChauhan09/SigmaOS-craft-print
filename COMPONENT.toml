@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-craft-print"
 version = "0.1.0"
-category = "craft"
+category = "Printing"
 description = "Craft print prepress and color separation studio for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
